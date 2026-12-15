@@ -1,0 +1,20 @@
+# docker compose -f shogo-recomp/linux/docker-compose.yml up -d --build   (from the repository root)
+# SHOGO_GAME: your Shogo 2.2 folder (default: shogo-recomp/game, the link Setup.cmd makes);
+# SHOGO_REBASED: shogo-recomp/work/rebased.
+services:
+  shogosrv:
+    build:
+      context: ../..
+      dockerfile: shogo-recomp/linux/Dockerfile
+    image: shogosrv:local
+    container_name: shogosrv
+    ports:
+      - "27888:27888/udp"
+      - "28037:28037/udp"
+    volumes:
+      - ${SHOGO_GAME:-../game}:/game:ro
+      - ${SHOGO_REBASED:-../work/rebased}:/rebased:ro
+      # - ./my-config:/config:ro     # a folder holding your own ShogoSrv.cfg
+    restart: unless-stopped
+    stdin_open: true
+    tty: true

@@ -1,0 +1,13 @@
+# Context is upstream/: send only what the server build needs.
+*
+!pcrecomp/runtime/recomp32
+!pcrecomp/runtime/win32hle
+!shogo-recomp/linux
+!shogo-recomp/src/recomp/gen/ShogoSrv
+!shogo-recomp/src/recomp/gen/server
+!shogo-recomp/src/recomp/gen/CSHELL
+!shogo-recomp/src/recomp/gen/CRES
+!shogo-recomp/src/recomp/gen/OBJECT
+!shogo-recomp/src/recomp/gen/SRES
+!shogo-recomp/src/recomp/gen/recomp_dispatch_server.c
+!shogo-recomp/src/recomp/gen/recomp_funcs.h
