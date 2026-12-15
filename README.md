@@ -14,6 +14,10 @@ This repository is the working state of
 > own copy of Shogo. The recompiled C is generated on your machine from your
 > copy, and it stays on your machine: it is gitignored, like the game itself.
 
+| Main menu | In game |
+|---|---|
+| ![Main menu of the recompiled game](screenshots/1.png) | ![Gameplay in the recompiled game](screenshots/2.png) |
+
 ## What works
 
 | | Status |
