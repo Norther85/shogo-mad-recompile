@@ -6,6 +6,8 @@ game/
 *.zip
 *.rez
 *.REZ
+*.smk
+*.SMK
 *.exe
 *.dll
 *.DLL

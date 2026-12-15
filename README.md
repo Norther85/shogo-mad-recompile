@@ -74,6 +74,11 @@ You need the **US CD of Shogo** (the disc, or an ISO image of it) and the
    - **everything in the disc's `Game\` folder**, and
    - **`Data\SHOGO.REZ`** from the disc, into the same folder (next to
      `Client.exe`, not in a `Data` subfolder).
+   - **`Movies\logo.smk` and `Movies\intro.smk`** from the disc, also straight
+     into that folder (not in a `Movies` subfolder). They are the Monolith logo
+     and the intro video that play at startup. Without them the game silently
+     skips both and starts at the main menu. The original game would have found
+     them on the CD drive instead; it looks in the game folder first.
 
    No installer has to run. An already-installed copy of the game works too.
 2. **The 2.2 patch.** Download `shogo_2214_full.zip`. It is on archive.org, in
@@ -83,7 +88,8 @@ You need the **US CD of Shogo** (the disc, or an ISO image of it) and the
    **`SHOGOP3.REZ`**. It should also have `SHOGO.REZ`, `SOUND.REZ`,
    `ShogoP.rez`, `SHOGOP2.REZ`, `SHOGOP4.REZ`, `ShogoSrv.exe`, `server.dll`,
    `d3d.ren`, `soft.ren`, `ima.dll`, `IMUSIC25.DLL`, `MSynth25.dll`, `AM18.dll`
-   and `mss32.dll`.
+   and `mss32.dll`, plus `Smackw32.dll`, `logo.smk` and `intro.smk` for the
+   videos.
 4. *Optional:* the community ShogoFix package replaces `AM18.dll` with a fixed
    build. Everything above was tested with that replacement; the original
    `AM18.dll` has not been tested here.
